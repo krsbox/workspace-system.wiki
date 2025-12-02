@@ -407,4 +407,3 @@ Found a problem in the docs? [Open a documentation issue](https://github.com/krs
 **Welcome to your intelligent workspace!** 🚀
 
 *Last updated: December 2, 2025*
-
